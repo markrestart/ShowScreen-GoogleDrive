@@ -1,0 +1,16 @@
+{
+  "id": "show.screen.template",
+  "name": "Template Module",
+  "version": "0.1.0",
+  "entry": "ShowScreen.Modules.Template.dll:ShowScreen.Modules.Template.TemplateModule",
+  "runtime": "inprocess",
+  "capabilities": ["http"],
+  "actions": [
+    {
+      "id": "hello",
+      "route": "/module/template/hello",
+      "method": "GET",
+      "paramsSchema": { "type": "object", "properties": { "name": { "type": "string" } } }
+    }
+  ]
+}
